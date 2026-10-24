@@ -20,11 +20,11 @@
 - **Needs improvement (3.5 point):** The content is superficial and lacks exploration of the topic.  
 - **Bonus (1 points):** Extra depth in research or critical thinking provided.
 
-#### [4] **Presentation skills (5 points + 1 bonus point)**
-- **Above average (5 points):** Presentation is delivered confidently, with excellent engagement, pacing, and use of visual aids.  
-- **Sufficient (4.5 points):** Presentation is clear and mostly engaging, with good use of pacing and visual aids.  
-- **Developing (4 points):** Presentation is somewhat engaging, but delivery lacks consistency in pacing or use of visual aids.  
-- **Needs improvement (3.5 points):** Presentation is difficult to follow due to poor delivery or minimal use of visual aids.  
+#### [4] **Presentation skills (5 points)**
+- **Above average (5 points):** Confident, engaging delivery with excellent pacing. Uses assertion-evidence slides with clear takeaway messages, effective visuals, and minimal text.
+- **Sufficient (4.5 points):** Clear, mostly engaging delivery with good pacing and visual aids. Slides generally communicate clear messages with limited text.  
+- **Developing (4 points):** Somewhat engaging, but delivery lacks consistent pacing. Slides are generally clear, but text could be reduced, and visuals or takeaway messages improved. 
+- **Needs improvement (3.5 points):** Presentation is presenter-centered rather than audience-centered, with ineffective visuals, text-heavy slides, and unclear takeaway messages.
 - **Bonus (1 point):** Exceptionally engaging delivery or innovative use of visual aids.  
 
 #### [5] **Overall presentation quality (5 points)**
