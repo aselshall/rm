@@ -1,6 +1,6 @@
 ## Communication Plan – EGN 6457: Research Methods 
 
-*(Fall - Online)*
+*(Fall 2026 - Online)*
 
 ### Regular and Substantive Interaction (RSI)
 
@@ -106,7 +106,7 @@ Tool Used: Canvas Inbox (primary), Outlook (secondary if needed)
 
 #### Purpose
 
-* Office hours: Check syllabus
+* Office hours: Tuesday 9:00 AM – 12:00 PM (see the [syllabus](https://aselshall.github.io/rm/))
 * Individual meetings by appointment for conceptual or technical support.
 * Exam review or clarification sessions as needed.
 

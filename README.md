@@ -2,9 +2,10 @@
 
 Florida Gulf Coast University  
 U.A. Whitaker College of Engineering  
-EGN 6457 Research Methods, Fall 2025  
-_Last updated: Aug 11, 2025_
+EGN 6457 Research Methods, Fall 2026  
+_Last updated: Dec 29, 2026_
 
+Simple Syllabus (Fall 2026): [Link](https://fgcu.simplesyllabus.com/doc/j5uocmd1o/?mode=view)  
 The Big Picture: [Link](https://aselshall.github.io/rm/hw/big-picture)    
 How to Find a Project Idea? [Link](https://aselshall.github.io/rm/hw/topics)   
 Proposal Requirements: [Link](https://aselshall.github.io/rm/hw/proposal-hw)    
@@ -14,7 +15,7 @@ Recorder Lessons (so far): [Link](https://www.youtube.com/playlist?list=PLYJuWYh
 Credit hours: 3  
 Class: Online Asynchronous   
 Exam: Research Proposal    
-Exam: Final Presentation – In-person on Friday Dec 5 from 5:30 pm to 9:00 pm at Merwin Hall 105
+Exam: Final Presentation – In-person on Monday, Nov 30 from 6:00 pm to 9:00 pm at Holmes Hall 439
 
 ### Instructor  
 **Ahmed S. Elshall, PhD**  
@@ -31,20 +32,17 @@ Office Hours:
 - By appointment using [this link](https://outlook.office.com/bookwithme/user/0ef6bb499a744b9baf3c2c5ba2e9bce0@fgcu.edu?anonymous&ismsaljsauthenabled&ep=plink)
 
 ### Course Description   
-The application of fundamental research to engineering and environmental problems. The course emphasizes theory and methods of conducting advanced research, including the scientific method.
+The application of statistical analyses to engineering problems. The course emphasizes theory and methods of conducting advanced research, including the scientific method.
 
-### Course Learning Objectives  
+### Course Learning Outcomes  
 By the end of this course, students will be able to:  
-- **Formulate a detailed and feasible research plan** for academic or industry-oriented projects, incorporating clear objectives, methodologies, and timelines.  
-- **Conduct literature reviews** and use advanced citation management tools to organize sources.  
-- **Identify and explain major methods** related to your research, understanding their applications and limitations.  
-- **Develop research-grade survey instruments** that ensure data reliability and validity, tailored to specific research questions.  
-- **Write detailed research proposals** that clearly communicate research objectives, methods, expected outcomes, and timeline.
-- **Develop data management plans** adhering to the FAIR (Findable, Accessible, Interoperable, Reusable) data principles to ensure proper handling and sharing of research data.  
-- **Deliver clear, concise, and persuasive oral presentations** of research proposals.  
-- **Critically evaluate research papers and proposals**, providing constructive feedback and identifying strengths and areas for improvement.  
+- **Formulate clear, testable research questions** based on the scientific method.  
+- **Conduct literature reviews** using academic databases and citation management tools.  
+- **Develop quantitative and/or qualitative research methods** and experimental designs for engineering research.  
+- **Evaluate ethical principles** in engineering research, including professional responsibility.  
+- **Apply best practices in technical writing, data management, and data visualization** to communicate engineering research findings.  
 
-### Recommended Textbook   
+### Recommended Textbook (Not Required)   
 - Cresswell, J.W., and Cresswell, J.D., Research design: Qualitative, Quantitative, and mixed methods approach (5th ed.), SAGE Publishing, Los Angeles.
 
 ## Course Schedule  
@@ -52,23 +50,22 @@ These topics and dates are tentative and subject to change based on class progre
 
 | Week | Date          | Topics / Activities                                                                                  | Assignments & Milestones  |
 | ---- | ------------- | -----------------------------------------------------------------------------------------------------| ------------------------- |
-| 1    | 18–24 Aug     | **0. Getting Started**<br>- Introduction to Research Methods <br><br>**1. Fundamentals**<br>- Research Paradigms   | —           |
-| 2    | 25–31 Aug     | **1. Fundamentals**<br>- Research Problem<br>- Research Proposal<br><br>**2. Literature Review**<br>- Overview                                               | 🟩 **Due:** Participation Reading 1 – [Big Picture](https://aselshall.github.io/rm/hw/big-picture) & [How to Find a Project Idea?](https://aselshall.github.io/rm/hw/topics)<br>🟩 **Due:** Participation Reading 2 – [Proposal Outline](https://aselshall.github.io/rm/hw/proposal-outline) & [Proposal Rubric](https://aselshall.github.io/rm/hw/proposal-rubric) |
-| 3    | 01–07 Sep     | *Labor Day (Sep 1)– No Classes*<br><br> **2. Literature Review**<br>- Library Resources *(Guest Lecturer)*<br>- Literature Search<br>- Citation Management        | 🟩 **Install:** [Zotero](https://www.zotero.org/download/)<br>🟩 **Due:** [HW1 Select a Research Topic](https://aselshall.github.io/rm/hw/hw1) *(graded)*|
-| 4    | 08–14 Sep     | **2. Literature Review**<br>- Writing Your Review                                                                              | 🟩 **Due:** Participation Reading 3 – [Why It Is a Blessing to Be Rejected](https://doi.org/10.1016/j.ejrh.2020.100717)<br>🟩 **Due:** Upload [Presentation 1 – Research Problem](https://aselshall.github.io/rm/hw/class-presentation1) |
-| 5    | 15–21 Sep     | **2. Literature Review**<br>- Technical Writing <br><br>**Presentation 1: Research Problem**  | —    |
-| 6    | 22–28 Sep     | **3. Methods**<br>- Method Development<br>- Group Exercise                                                                                                   | 🟨 **Milestone:** [HW2 Develop a Research Question](https://aselshall.github.io/rm/hw/hw2) *(Not graded)*  |
-| 7    | 29 Sep–05 Oct | **3. Methods**<br>- Lab Methods *(ICP-MS, HPLC, GC/MS, TOC, or Nutrients)* – Off-campus at [ETI](https://www.google.com/maps/place/16301+Innovation+Ln,+Fort+Myers,+FL+33913)                                                                                                         | 🟩 **Due:** Upload [Presentation 2 – Introduction](https://aselshall.github.io/rm/hw/class-presentation2)       |
-| 8    | 06–12 Oct     | **3. Methods**<br>- Ethics in Engineering and Research<br><br> **Presentation 2: Introduction** |—           |
-| 9    | 13–19 Oct     | **4. Completing the Research Proposal**<br>- Expected Results and Timeline<br>- Title and Abstract                                                           |🟨 **Milestone:** [HW3 Write the Introduction](https://aselshall.github.io/rm/hw/hw3) *(Not graded)*<br>🟩 **Due:** Participation Reading 4 – [So What?](https://aselshall.github.io/rm/hw/so-what) or [Why does it matters?](https://aselshall.github.io/rm/m05/why-does-this-matter)|
-| 10   | 20–26 Oct     | **5. Data Management**<br> - FAIR Data Principles<br>- Data Management Plan <br>- GitHub for Data Sharing |—  |
-| 11   | 27 Oct–02 Nov | **6. Visualization** <br>- Publication-quality Figures <br>- Conceptual Diagrams and Graphical Abstracts                                                        | 🟩 **Due:** Upload [ Presentation 3 – Methods](https://aselshall.github.io/rm/hw/class-presentation3)   |
-| 12   | 03–09 Nov     | **Project Day**<br><br>**Presentation 3: Methods** | —   |
-| 13   | 10–16 Nov     | **7. Presentation skills**<br> - Delivering an Engaging Talk <br>- Audience-centric Techniques<br>- Slide Design <br><br> *Veteran’s Day (Nov 11)– No Classes* | 🟨 **Milestone:** [HW4 Method Development](https://aselshall.github.io/rm/hw/hw4) *(Not graded)* |
-| 14   | 17–23 Nov     | **Project Day**                                                                                                                                              |  |
-| 15   | 24–30 Nov     | **Project Day**<br><br>*Thanksgiving (Nov 26-30) – No Classes*                                                                                                   | 🟥 **Due:** [Research Proposal](https://aselshall.github.io/rm/hw/proposal-hw)   |
-| 16   | 05 Dec        | **In-Person Proposal Presentations** – Merwin Hall 105, 5:30–9:00 PM                                                                                         | 🟥 **Due:** [Proposal Presentation](https://aselshall.github.io/rm/hw/presentation-hw) |
-| 17| 08-12 Dec| **Final Exam Week** <br> - No Final Exam | | 
+| 1    | 17–23 Aug     | **0. Getting Started**<br>- Introduction to Research Methods <br><br>**1. Fundamentals**<br>- Research Paradigms   | —           |
+| 2    | 24–30 Aug     | **1. Fundamentals**<br>- Research Problem<br>- Research Proposal<br><br>**2. Literature Review**<br>- Overview                                               | 🟩 **Due:** Participation Reading 1 – [Big Picture](https://aselshall.github.io/rm/hw/big-picture) & [How to Find a Project Idea?](https://aselshall.github.io/rm/hw/topics)<br>🟩 **Due:** Participation Reading 2 – [Proposal Outline](https://aselshall.github.io/rm/hw/proposal-outline) & [Proposal Rubric](https://aselshall.github.io/rm/hw/proposal-rubric) |
+| 3    | 31 Aug–06 Sep | **2. Literature Review**<br>- Library Resources *(Guest Lecturer)*<br>- Literature Search<br>- Citation Management        | 🟩 **Install:** [Zotero](https://www.zotero.org/download/)<br>🟩 **Due:** [HW1 Select a Research Topic](https://aselshall.github.io/rm/hw/hw1) *(graded)*|
+| 4    | 07–13 Sep     | *Labor Day (Sep 7) – No Classes*<br><br>**2. Literature Review**<br>- Writing Your Review                                                                              | 🟩 **Due:** Participation Reading 3 – [Why It Is a Blessing to Be Rejected](https://doi.org/10.1016/j.ejrh.2020.100717)<br>🟩 **Due:** Upload [Presentation 1 – Research Problem](https://aselshall.github.io/rm/hw/class-presentation1) |
+| 5    | 14–20 Sep     | **2. Literature Review**<br>- Technical Writing <br><br>**Presentation 1: Research Problem**  | —    |
+| 6    | 21–27 Sep     | **3. Methods**<br>- Method Development<br>- Group Exercise                                                                                                   | 🟨 **Milestone:** [HW2 Develop a Research Question](https://aselshall.github.io/rm/hw/hw2) *(Not graded)*  |
+| 7    | 28 Sep–04 Oct | **3. Methods**<br>- Lab Methods *(ICP-MS, HPLC, GC/MS, TOC, or Nutrients)* – Off-campus at [ETI](https://www.google.com/maps/place/16301+Innovation+Ln,+Fort+Myers,+FL+33913)                                                                                                         | 🟩 **Due:** Upload [Presentation 2 – Introduction](https://aselshall.github.io/rm/hw/class-presentation2)       |
+| 8    | 05–11 Oct     | **3. Methods**<br>- Ethics in Engineering and Research<br><br> **Presentation 2: Introduction** |—           |
+| 9    | 12–18 Oct     | **4. Completing the Research Proposal**<br>- Expected Results and Timeline<br>- Title and Abstract                                                           |🟨 **Milestone:** [HW3 Write the Introduction](https://aselshall.github.io/rm/hw/hw3) *(Not graded)*<br>🟩 **Due:** Participation Reading 4 – [So What?](https://aselshall.github.io/rm/hw/so-what)|
+| 10   | 19–25 Oct     | **5. Data Management**<br> - FAIR Data Principles<br>- Data Management Plan <br>- GitHub for Data Sharing |—  |
+| 11   | 26 Oct–01 Nov | *Study Day (Oct 27) – No Classes*<br><br>**6. Visualization** <br>- Publication-quality Figures <br>- Conceptual Diagrams and Graphical Abstracts                                                        | 🟩 **Due:** Upload [ Presentation 3 – Methods](https://aselshall.github.io/rm/hw/class-presentation3)   |
+| 12   | 02–08 Nov     | **Project Day**<br><br>**Presentation 3: Methods** | —   |
+| 13   | 09–15 Nov     | **7. Presentation skills**<br> - Delivering an Engaging Talk <br>- Audience-centric Techniques<br>- Slide Design <br><br> *Veteran’s Day (Nov 11)– No Classes* | 🟨 **Milestone:** [HW4 Method Development](https://aselshall.github.io/rm/hw/hw4) *(Not graded)* |
+| 14   | 16–22 Nov     | **Project Day**                                                                                                                                              |  |
+| 15   | 23–29 Nov     | **Project Day**<br><br>*Thanksgiving (Nov 25–28) – No Classes*                                                                                                   | — |
+| 16   | 30 Nov–04 Dec | **In-Person Proposal Presentations** – Monday, Nov 30, 6:00–9:00 PM, Holmes Hall 439<br><br>**Final Exam Week**<br>- No Final Exam | 🟥 **Due:** [Research Proposal](https://aselshall.github.io/rm/hw/proposal-hw)<br>🟥 **Due:** [Proposal Presentation](https://aselshall.github.io/rm/hw/presentation-hw) |
 
 **Color Symbols**
 - 🟩 Participation grade – Activities that count toward your participation grade
@@ -85,6 +82,8 @@ These topics and dates are tentative and subject to change based on class progre
 
 If these classes do not align with your research interests or schedule notify the instructor via the Laboratory Methods discussion on Canvas by providing a specific, research-related makeup plan (e.g., watching relevant tutorials, reviewing methods papers, or completing targeted readings). Check the [Laboratory Methods Classes](https://aselshall.github.io/rm/m04/lab) for details.
 
+Alternatively, there will be an optional field trip to Immokalee on the last Friday in October (Oct 30), 8:00 AM – 2:00 PM. This can be another makeup for the lab classes.
+
 #### Project day
 - Dedicated time for independent or group work with your supervisor on your research proposal
 
@@ -100,14 +99,14 @@ For each presentation cycle:
 - Watch 4 classmates’ presentations and ask 1 question each (*during week*)
 - Respond to questions and upload 4 peer evaluations (*after week*)
 - Loading your presentation by the due date to give your classmates enough time to review your presentation and provide meaningful feedback.
-- Late Policy: The [Late Assignment Policy](#late-assignment-policy) applies.
+- Late Policy: The [Late Submission Policy](#late-submission-policy) applies.
 
 ## Assessment and Grading  
 
 ### Assessment plan (100%)  
-- Participation: 50%  
-- Research project presentation: 25%  
-- Research project proposal: 25%  
+- Participation: 40%  
+- Research project presentation: 30%  
+- Research project proposal: 30%  
 
 ### Grading scale  
 The instructor may elect to employ a curve that favors the students.
@@ -120,8 +119,8 @@ The instructor may elect to employ a curve that favors the students.
 | B | 83% to 86.99% | C- | 70% to 72.99% |
 
 ### General notes  
-- Grades Due from Faculty by noon Tuesday, 16 December 2025  
-- If you are falling behind, consult the [academic calendar](https://www.fgcu.edu/academics/academiccalendar/) for the last day to drop: 
+- Grades Due from Faculty by noon Tuesday, 8 December 2026  
+- If you are falling behind, consult the [academic calendar](https://www.fgcu.edu/academics/academiccalendar/) for the last day to drop. The last day to withdraw without academic penalty is Monday, 26 October 2026, at 5 pm.
 - Incomplete grades are granted in exceptional circumstances (e.g., medical emergency)
 
 ### Participation 
@@ -149,17 +148,22 @@ the [Exit Ticket Participation Log](https://aselshall.github.io/rm/hw/participat
 ## Course Policies
 
 ### Generative AI Policy  
+In this course, the use of AI is sometimes permitted. Assignments will list the acceptable use of AI tools and the documentation requirements for acknowledging AI use.
+
 Use of generative AI tools (e.g., ChatGPT, Gemini, Perplexity, Consensus) is prohibited on any assignment marked “AI Not Permitted” and will result in a grade of zero. For all other work, AI use must be cited. Violations will be treated as academic dishonesty and will be subject to [Policy for Academic Integrity Violations](#policy-for-academic-integrity-violations).
+
+### Attendance Policy  
+For participation you need to watch recorded videos and complete exit tickets (about 25 videos) and complete all participation activities.
 
 ### Late Submission Policy  
 - If you encounter challenges that may affect your ability to submit on time, please communicate with the instructor as early as possible to explore possible accommodations.
-- Deadline maybe extended for [execused absences](#Execused-Absence-Policy)
-- Unexecused late submissions received after the deadline will incur a penalty of 20% per day of the total possible points
-- Once the solutions and grades are posted, late unexecused submissions will not be accepted, and a score of zero will be assigned
+- Deadline may be extended for [excused absences](#excused-absence-policy)
+- Unexcused late submissions received after the deadline will incur a penalty of 20% per day of the total possible points
+- Once the solutions and grades are posted, late unexcused submissions will not be accepted, and a score of zero will be assigned
 
-### Execused Absence Policy
+### Excused Absence Policy
 - Absence excuse requires written documentation from a certified medical professional, faculty member, administration, coach, or athletic director.
-- Absence will be execused after the verification of the submitted document
+- Absence will be excused after the verification of the submitted document
 - Any attempt to falsify documents will be taken very seriously in accordance with the [Policy for Academic Integrity Violations](#policy-for-academic-integrity-violations).
 
 ### Financial Aid Statement  
@@ -173,7 +177,7 @@ As of fall 2015, all faculty members are required to use Canvas to confirm a stu
 The learning outcomes for the Master of Science in Engineering (MSE) Program are as follows: [Link](https://aselshall.github.io/rm/admin/outcome)
 
 ### Core Syllabus Policies  
-FGCU has a set of central policies related to student recording class sessions, academic integrity and grievances, student accessibility services, academic disruption, generative AI, and religious observances that apply to all courses at FGCU. Be sure to review these online at: [FGCU Core Syllabus Policy Statements](https://www.fgcu.edu/about/leadership/officeoftheprovost/core-syllabus-policy-statements)
+FGCU has a set of central policies related to student recording class sessions, academic integrity and grievances, student accessibility services, academic disruption, generative AI, and religious observances that apply to all courses at FGCU. Be sure to review these online at: [FGCU Core Syllabus Policy Statements](https://www.fgcu.edu/about/officeoftheprovost/core-syllabus-policy-statements)
 
 ### Syllabus Change Policy  
 Except for changes that substantially affect the implementation of the evaluation (grading) statement, this syllabus is a guide for the course and is subject to change with advance notice.

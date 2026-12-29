@@ -5,15 +5,15 @@ In this presentation, you will communicate the core elements of your research pr
 
 ### Date and Venue
 - This is an in-person presentation (not online)
-- Date and time: Dec-5 from 5:30 pm to 9:00 pm 
-- Location: Merwin Hall 105
-- The first presentation will start ar 5:30 pm sharp so be there a few minute early
+- Date and time: Monday, Nov 30, 2026 from 6:00 pm to 9:00 pm 
+- Location: Holmes Hall 439
+- The first presentation will start at 6:00 pm sharp so be there a few minute early
 
 ### Time
 - Total Time: 15 minutes per presentation
 - Presentation: 12 minutes
 - Q&A and Transition: 3 minutes
-- Presentation order: You must be ready to present at anytime from 5:30 PM to 9:00 PM
+- Presentation order: You must be ready to present at anytime from 6:00 PM to 9:00 PM
 
 ### Guidelines
 - The instructor will collect your peer-evaluation forms at the end of the class so do not forget to add your name on them
